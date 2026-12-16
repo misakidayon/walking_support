@@ -3,5 +3,5 @@
 *.pt
 *.code-workspace
 __pycache__/
-*.log
-logs/
+logs/*
+!logs/*.csv
